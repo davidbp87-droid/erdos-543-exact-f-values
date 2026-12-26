@@ -1,0 +1,53 @@
+N=2 f=1 types=1
+N=3 f=3 types=1
+N=4 f=3 types=2
+N=5 f=4 types=1
+N=6 f=4 types=1
+N=7 f=4 types=1
+N=8 f=4 types=3
+N=9 f=5 types=2
+N=10 f=5 types=1
+N=11 f=5 types=1
+N=12 f=5 types=2
+N=13 f=5 types=1
+N=14 f=5 types=1
+N=15 f=6 types=1
+N=16 f=6 types=5
+N=17 f=6 types=1
+N=18 f=6 types=2
+N=19 f=6 types=1
+N=20 f=6 types=2
+N=21 f=6 types=1
+N=22 f=6 types=1
+N=23 f=6 types=1
+N=24 f=6 types=3
+N=25 f=6 types=2
+N=26 f=6 types=1
+N=27 f=7 types=3
+N=28 f=7 types=2
+N=29 f=7 types=1
+N=30 f=7 types=1
+N=31 f=7 types=1
+N=32 f=7 types=7
+N=33 f=7 types=1
+N=34 f=7 types=1
+N=35 f=7 types=1
+N=36 f=7 types=4
+N=37 f=7 types=1
+N=38 f=7 types=1
+N=39 f=7 types=1
+N=40 f=7 types=3
+N=41 f=7 types=1
+N=42 f=7 types=1
+N=43 f=7 types=1
+N=44 f=7 types=2
+N=45 f=8 types=2
+N=46 f=8 types=1
+N=47 f=8 types=1
+N=48 f=8 types=5
+N=49 f=8 types=2
+N=50 f=8 types=2
+
+real	9m4.391s
+user	1m40.039s
+sys	0m0.117s

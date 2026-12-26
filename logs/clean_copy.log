@@ -1,0 +1,25 @@
+primary census reproduces data/ OK
+N=2 brute-force Python f=1 threshold counts OK
+N=3 brute-force Python f=3 threshold counts OK
+N=4 brute-force Python f=3 threshold counts OK
+N=5 brute-force Python f=4 threshold counts OK
+N=6 brute-force Python f=4 threshold counts OK
+N=7 brute-force Python f=4 threshold counts OK
+N=8 brute-force Python f=4 threshold counts OK
+N=9 brute-force Python f=5 threshold counts OK
+N=10 brute-force Python f=5 threshold counts OK
+N=11 brute-force Python f=5 threshold counts OK
+N=12 brute-force Python f=5 threshold counts OK
+N=13 brute-force Python f=5 threshold counts OK
+N=14 brute-force Python f=5 threshold counts OK
+N=15 brute-force Python f=6 threshold counts OK
+N=16 brute-force Python f=6 threshold counts OK
+spot check N=25 (Z/5)^2 k=5 cover=0, k=6 cover=90960 OK
+CSV threshold logic OK for N=2..50 (exact integer comparisons)
+VERIFY543 PASS
+NEGATIVE CONTROLS 543 PASS (mutations rejected as expected)
+RUN543 PASS
+
+real	13m38.407s
+user	1m52.324s
+sys	0m0.198s
